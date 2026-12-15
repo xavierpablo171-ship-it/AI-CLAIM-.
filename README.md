@@ -1,39 +1,39 @@
- Pablo Javier Lazarte
+Pablo Javier Lazarte
 
 Independent Researcher & AI Systems Architect
 
-I am an independent researcher and systems architect focused on exploring and developing approaches to complex technological challenges.
+Rosario, Argentina
 
-My work is driven by independent research, systems thinking, and the exploration of how different disciplines can be connected to create new technological solutions.
+About
 
-Areas of Interest
+I am an independent researcher and self-taught AI systems architect focused on developing approaches to cryptographic verification, accountability, and trustworthy artificial intelligence.
 
-- Artificial Intelligence and trustworthy AI
-- Systems architecture and design
-- Cryptographic technologies
-- Digital accountability and verification
-- Emerging technology and innovation
-- Independent research and interdisciplinary problem-solving
+My work combines independent research, systems thinking, and practical development, with a particular interest in how technology can make AI evaluation more transparent, traceable, and independently verifiable.
 
-Current Research
+I approach complex problems through independent investigation, experimentation, and the development of original systems.
 
-I am the creator and independent developer of AI-CLAIM, a research project exploring cryptographic verification, accountability, and integrity in AI evaluation.
+Research & Development
 
-My approach combines systems architecture, independent investigation, and the development of original technical concepts.
+My current work focuses on:
 
-Background
+- Cryptographic verification and data integrity.
+- AI accountability and trustworthy AI.
+- Evaluation traceability and provenance.
+- Independent verification of digital records.
+- Systems architecture and applied research.
 
-I follow an autodidactic path, developing my knowledge through independent study, experimentation, research, and practical work.
+AI-CLAIM
 
-I believe meaningful innovation can emerge from curiosity, persistence, critical thinking, and the ability to approach problems from different perspectives.
+AI-CLAIM is an independently developed research and engineering initiative focused on cryptographic verification, AI accountability, and the integrity of AI evaluation records.
+
+Its objective is to strengthen the reliability, traceability, and independent verifiability of evidence generated during AI evaluation processes.
+
+Developed independently by Pablo Javier Lazarte.
 
 Professional Profile
 
+Independent Researcher
+AI Systems Architect
+Self-taught researcher and developer
+
 Pablo Javier Lazarte
-Independent Researcher & AI Systems Architect
-
-"BridgeAI – Innovate UK Profile" (https://www.b2match.com/e/bridgeai-accelerating-ai-deployment/participants/3802619)
-
----
-
-Independent research. Systems thinking. Technological innovation.
