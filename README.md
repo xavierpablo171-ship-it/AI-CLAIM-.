@@ -1,35 +1,68 @@
-# AI-CLAIM-.
-AI-CLAIM: a framework for cryptographic verification, AI accountability, and trustworthy AI evaluation. Anchors evaluator provenance and record integrity via SHA3-512, Merkle proofs, and ML-DSA-65 (NIST FIPS 204), enabling independent third-party verification. By Pablo Lazarte, Independent Researcher &amp; AI Systems Architect.
-# Pablo Lazarte
+ Pablo Javier Lazarte
 
-**Independent Researcher & AI Systems Architect** — Rosario, Argentina
+Independent Researcher | AI Systems Architect
 
-I work on cryptographic verification, accountability, and trustworthy evaluation of AI systems.
+I am an independent researcher and self-directed systems architect focused on the intersection of artificial intelligence, cryptographic verification, system integrity, accountability, and trustworthy AI evaluation.
 
-## Research focus
+My work is driven by a systems-oriented approach: understanding complex problems, identifying structural weaknesses, and developing architectures designed to make processes more traceable, verifiable, and accountable.
 
-- Evaluator provenance
-- Record integrity
-- Independent verification
-- AI accountability and trustworthy AI evaluation
+I independently research, design, and develop technical frameworks, combining conceptual research, architectural design, implementation, and systematic testing.
 
-## AI-CLAIM
+Professional focus
 
-AI-CLAIM is a framework for cryptographic verification of AI evaluation records: it anchors evaluator identity, preserves record integrity, and enables third-party verification of results.
+My areas of research and development include:
 
-Core cryptographic components:
-- **SHA3-512** — record hashing
-- **Merkle proofs** — inclusion and integrity of evaluation records
-- **ML-DSA-65** (NIST FIPS 204) — post-quantum signature support
+- AI accountability and trustworthy AI.
+- Cryptographic integrity and data provenance.
+- Verification and traceability of AI evaluation records.
+- Independent verification architectures.
+- System design, integrity controls, and auditability.
+- Regulatory and technical assurance frameworks.
 
-→ Public overview: [`ai-claim-showcase`](https://github.com/tu-usuario/ai-claim-showcase)
+Research and development
 
-## Projects
+AI-CLAIM
 
-| Project | Description | Visibility |
-|---|---|---|
-| AI-CLAIM | Cryptographic verification framework for AI evaluation | Core private · overview public |
-| Fénix | [una línea: qué es y qué problema resuelve] | [public/private] |
+AI-CLAIM is my principal independent research and development initiative.
+
+It explores cryptographic verification, provenance, traceability, and integrity mechanisms for AI evaluation records, with the objective of making evaluation processes more independently verifiable and accountable.
+
+The project combines systems architecture, cryptographic mechanisms, and structured testing.
+
+Its core implementation and internal technical documentation are not publicly released at this stage. Further information can be shared selectively for appropriate technical and institutional discussions.
+
+Important scope distinction: AI-CLAIM addresses the integrity and traceability of evaluation records. Cryptographic integrity does not, by itself, establish the truth, accuracy, or substantive validity of the underlying evidence, nor does it constitute external certification or regulatory compliance.
+
+Approach
+
+My approach is based on five principles:
+
+1. Evidence before claims — technical statements should be supported by demonstrable results.
+2. Traceability by design — processes and decisions should leave structured, auditable records.
+3. Independent verification — systems should enable verification beyond the original producer whenever possible.
+4. Architectural thinking — problems should be addressed through coherent system design rather than isolated features.
+5. Technical transparency — implemented capabilities, tested results, and limitations must be clearly distinguished.
+
+Professional background
+
+I am a self-directed researcher and independent systems architect.
+
+My work has developed through independent study, experimentation, architectural design, and hands-on implementation rather than a conventional academic or corporate research pathway.
+
+I am particularly interested in collaborating with organisations, researchers, and technology teams working on AI assurance, trustworthy AI, cryptographic systems, and the practical challenges of AI accountability.
+
+Institutional and professional presence
+
+Innovate UK – BridgeAI
+
+My professional profile and research interests are presented through the BridgeAI ecosystem.
+
+"View my BridgeAI profile" (https://www.b2match.com/e/bridgeai-accelerating-ai-deployment/participants/3802619)
+
+---
+
+Pablo Javier Lazarte
+Independent Researcher & AI Systems Architect
 
 ## Elsewhere
 
